@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "mimo-api-builder"
+version = "0.1.0"
+description = "API scaffolding and generation tool using MiMo reasoning to design RESTful APIs from natural language specifications"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
